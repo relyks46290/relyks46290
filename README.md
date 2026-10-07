@@ -1,9 +1,9 @@
 ## Skyler Ozenbaugh
 
-I evaluate AI systems and build the tools that measure them.
+I figure out where AI fits and where it doesn't, then build the parts that work.
 
-Juris Doctor. MSIT in progress. Nine years in the Marine Corps. Currently doing
-AI penetration-testing R&D at Bugcrowd.
+Juris Doctor. MSIT in progress. Nine years in the Marine Corps. AI Advisor at
+OQS, LLC.
 
 Everything I build runs on my own hardware. Ollama, ChromaDB, MCP. No API keys.
 
@@ -48,8 +48,9 @@ string is there or it is not.
 ```
 Python, SQL, PowerShell
 ChromaDB, Ollama, MCP SDK, scikit-learn, pandas, NumPy
+Claude Code, VS Code, GitHub Copilot
 Local inference on AMD hardware, Vulkan backend
-Git, GitHub, Gitea
+Git, GitHub
 ```
 
 Juris Doctor. Legislative bill drafting for the New Hampshire General Court,
