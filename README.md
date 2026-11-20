@@ -18,11 +18,11 @@ the other two never got and lost two they had. Nobody decided this. It happened
 because copying a file is easier than parameterizing one.
 
 I consolidated them into one server driven by a config file. The total line count
-barely moved. The README says so, with the numbers.
+barely moved.
 
 [Repository](https://github.com/relyks46290/mcp-servers)
 
-### local-rag-eval
+### rag-eval-harness
 
 A local RAG pipeline and a harness that measures whether it answers.
 
@@ -41,7 +41,7 @@ string is there or it is not.
 
 `--compare` diffs two runs and exits nonzero if anything that passed now fails.
 
-[Repository](https://github.com/relyks46290/local-rag-eval)
+[Repository](https://github.com/relyks46290/rag-eval-harness)
 
 ### Specifications
 
@@ -54,9 +54,8 @@ Git, GitHub
 ```
 
 Juris Doctor. Legislative bill drafting for the New Hampshire General Court,
-contract review, regulatory compliance. This matters for AI work in regulated
-industries, where a decision has to be explainable after the fact and "the model
-produced it" is not an explanation.
+contract review, regulatory compliance. In regulated industries, a decision has
+to be explainable after the fact. "The model produced it" is not an explanation.
 
 USMC 2005 to 2014. Legal services, then reconnaissance. Sergeant, honorable
 discharge.
