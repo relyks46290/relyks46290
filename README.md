@@ -1,4 +1,4 @@
-## Skyler Ozenbaugh
+## Skyler O.
 
 I figure out where AI fits and where it doesn't, then build the parts that work.
 
